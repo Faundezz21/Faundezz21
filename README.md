@@ -8,7 +8,7 @@
   </a>
 </p>
 
-<h3 align="center">¡Hola! Soy Cristóbal 👋 · Ingeniería de Ejecución en Informática (en curso)</h3>
+<h3 align="center">¡Hola! Soy Cristóbal 👋 · Egresado de Ingeniería de Ejecución en Informática</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Ubicación-Biobío,_Chile-0A66C2?style=flat-square&logo=googlemaps&logoColor=white" />
@@ -45,6 +45,10 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 | 🔥 [**CoreBlaze**](https://github.com/Faundezz21/CoreBlaze) | Stress test, benchmark y monitor térmico de CPU y GPU para Windows: estrés AVX2 + FMA y con compute shader de DirectX 11, puntaje propio, protección térmica y veredicto de refrigeración. | C# · .NET 8 · WebView2 · DirectX 11 |
 | 📱 [**V-Screen**](https://github.com/Faundezz21/V-Screen) | Visualización y control de teléfonos Android desde Windows a 120 Hz, con audio, grabación, capturas y transferencia de archivos. | Python · scrcpy · VBScript |
 | 🛒 [**Cartgo**](https://github.com/Faundezz21/Cart-Go) | Tienda e-commerce con catálogo, filtros, carro con cupones, checkout con control de stock transaccional y panel de administración con métricas de ventas. | Next.js 15 · React 19 · TypeScript · MySQL |
+| 🥗 [**RabEat**](https://github.com/Faundezz21/Rabeat) | Aplicación Android nativa de nutrición, ayuno intermitente y entrenamiento con análisis multimodal de comidas mediante Gemini, escáner de códigos de barras y sincronización con Firebase. | Kotlin · Gemini AI · CameraX · Firebase |
+| 🧾 [**VortexDesk**](https://github.com/Faundezz21/VortexDesk) | Mesa de ayuda y gestión de tickets local y portable con eventos en tiempo real (SSE), tablas con TanStack Table y autenticación persistida. | Next.js · TypeScript · PostgreSQL · Prisma |
+| 📦 [**VortexERP**](https://github.com/Faundezz21/VortexErp) | ERP de logística, bodegas, inventario por lotes (FEFO), compras, despachos, flota, tesorería y kardex con API REST documentada en Swagger. | Laravel 13 · React · TypeScript · MySQL · Docker |
+| 🔧 [**DroidCore ADB**](https://github.com/Faundezz21/Droid_Core) | Aplicación de escritorio para Windows (sin root) para optimizar teléfonos Android por USB en segundos, ajustar animaciones y limpiar cachés. | PHP · ADB · Windows |
 
 ---
 
@@ -140,7 +144,7 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 
 | Programa | Institución | Estado |
 |---|---|---|
-| 🎯 Ingeniería de Ejecución en Informática | Universidad Católica de la Santísima Concepción (UCSC) | Cursando 4° año |
+| 🎯 Ingeniería de Ejecución en Informática | Universidad Católica de la Santísima Concepción (UCSC) | **Egresado** |
 | 💻 Técnico Universitario Analista de Sistemas y Programador de Dispositivos Informáticos | UCSC | **Titulado** |
 | 📡 Técnico de Nivel Medio en Telecomunicaciones | Colegio Tecnológico Darío Salas | **Titulado** (2018 – 2020 · Nota 6,7) |
 
