@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://cfdevelopment.cl/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=620&lines=Desarrollador+Full+Stack;.NET+%C2%B7+Angular+%C2%B7+Laravel;APIs+REST+y+bases+de+datos+SQL+%2F+NoSQL;An%C3%A1lisis+de+datos+con+Power+BI;8+certificaciones+profesionales+de+Google" alt="Desarrollador Full Stack · .NET · Angular · Laravel · Power BI" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=640&lines=Desarrollador+Full+Stack;Next.js+%C2%B7+React+%C2%B7+TypeScript;Laravel+%C2%B7+C%23+.NET+%C2%B7+Angular;APIs+REST+y+bases+de+datos+SQL;9+certificaciones+profesionales+de+Google" alt="Desarrollador Full Stack · Next.js · React · TypeScript · Laravel · .NET" />
   </a>
 </p>
 
@@ -27,55 +27,58 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 
 - 🏗️ Arquitectura de software y diseño de bases de datos relacionales y NoSQL
 - 🔌 Construcción y consumo de APIs REST documentadas (Swagger / OpenAPI)
-- 📊 Análisis de datos y dashboards con Power BI, Excel y SQL
-- 📱 Desarrollo de aplicaciones web y móviles escalables
+- 📊 Análisis de datos y dashboards con Python, Power BI, DAX y SQL
+- 📱 Desarrollo de aplicaciones web Full Stack y móviles escalables
 - 🛠️ Soporte técnico N1/N2 en hardware, servidores y redes
-- 🌱 Actualmente profundizando en: Cloud (AWS / GCP), contenedores y analítica de datos
+- 🤖 Flujo de desarrollo acelerado con agentes de IA, CI/CD y contenedores
 
 ---
 
 ### 🚀 Proyectos Destacados
 
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| 📅 [**Vortex Booking**](https://github.com/Faundezz21/Vortex_Booking) | Sistema de reservas de salas de estudio universitarias con check-in por QR, liberación automática por inasistencia, lista de espera y exportación iCal. Incluye 79 tests y CI. | Laravel 13 · Livewire · PostgreSQL · Docker |
-| 💊 [**MediVortex**](https://github.com/Faundezz21/MediVortex) | Plataforma logística para droguería: inventario por lotes con ubicaciones, despacho FEFO, trazabilidad, roles y mapa 2D/3D de bodega. | Laravel · MySQL · Tailwind · Alpine.js · Three.js |
-| 📊 [**Vortex Insight**](https://github.com/Faundezz21/Vortes_Insight) | Pipeline de datos sobre ~12,8 millones de órdenes de compra del Estado (ChileCompra 2019–2025) y dashboard de análisis de contratación y concentración de proveedores. | Python · Pandas · Power BI · DAX |
-| 🖥️ [**Vortex Core**](https://github.com/Faundezz21/Vortex_Core) | Centro de telemetría y control térmico para laptops Windows, alternativa liviana a las suites OEM. Incluye instalador, tests y CI. | Python · PowerShell · JavaScript · Inno Setup |
-| 🔥 [**CoreBlaze**](https://github.com/Faundezz21/CoreBlaze) | Stress test, benchmark y monitor térmico de CPU y GPU para Windows: estrés AVX2 + FMA y con compute shader de DirectX 11, puntaje propio, protección térmica y veredicto de refrigeración. | C# · .NET 8 · WebView2 · DirectX 11 |
-| 📱 [**V-Screen**](https://github.com/Faundezz21/V-Screen) | Visualización y control de teléfonos Android desde Windows a 120 Hz, con audio, grabación, capturas y transferencia de archivos. | Python · scrcpy · VBScript |
-| 🛒 [**Cartgo**](https://github.com/Faundezz21/Cart-Go) | Tienda e-commerce con catálogo, filtros, carro con cupones, checkout con control de stock transaccional y panel de administración con métricas de ventas. | Next.js 15 · React 19 · TypeScript · MySQL |
-| 🥗 [**RabEat**](https://github.com/Faundezz21/Rabeat) | Aplicación Android nativa de nutrición, ayuno intermitente y entrenamiento con análisis multimodal de comidas mediante Gemini, escáner de códigos de barras y sincronización con Firebase. | Kotlin · Gemini AI · CameraX · Firebase |
-| 🧾 [**VortexDesk**](https://github.com/Faundezz21/VortexDesk) | Mesa de ayuda y gestión de tickets local y portable con eventos en tiempo real (SSE), tablas con TanStack Table y autenticación persistida. | Next.js · TypeScript · PostgreSQL · Prisma |
-| 📦 [**VortexERP**](https://github.com/Faundezz21/VortexErp) | ERP de logística, bodegas, inventario por lotes (FEFO), compras, despachos, flota, tesorería y kardex con API REST documentada en Swagger. | Laravel 13 · React · TypeScript · MySQL · Docker |
-| 🔧 [**DroidCore ADB**](https://github.com/Faundezz21/Droid_Core) | Aplicación de escritorio para Windows (sin root) para optimizar teléfonos Android por USB en segundos, ajustar animaciones y limpiar cachés. | PHP · ADB · Windows |
+| Proyecto | Descripción | Stack | Demo |
+|---|---|---|---|
+| 🛒 [**Cartgo**](https://github.com/Faundezz21/Cart-Go) | Tienda e-commerce Full Stack con catálogo dinámico, cupones, checkout transaccional de stock y panel de ventas. | Next.js 15 · React 19 · TypeScript · MySQL · Vercel | [Ver demo](https://cartgo.cfdevelopment.cl) |
+| 🧾 [**VortexDesk**](https://github.com/Faundezz21/VortexDesk) | Mesa de ayuda y gestión de tickets con eventos en tiempo real (SSE), control SLA automático, base de conocimiento y roles. | Next.js 16 · React 19 · TypeScript · Prisma · PostgreSQL | [Ver demo](https://desk.cfdevelopment.cl) |
+| 💊 [**MediVortex**](https://github.com/Faundezz21/MediVortex) | Plataforma logística para droguería: inventario por lotes, despacho FEFO, actas PDF con firma digital, QR y mapa 2D/3D. | Laravel · PHP 8.4 · MySQL · Tailwind · Three.js | [Ver demo](https://medivortex.cfdevelopment.cl) |
+| 📅 [**Vortex Booking**](https://github.com/Faundezz21/Vortex_Booking) | Sistema de reservas de salas con check-in por QR, liberación automática, lista de espera, bloqueo pesimista y 79 tests en CI. | Laravel 13 · Livewire 4 · PostgreSQL · Docker | [Ver demo](https://booking.cfdevelopment.cl) |
+| 📦 [**VortexERP**](https://github.com/Faundezz21/VortexErp) | ERP logístico integral: bodegas, kardex valorizado, lotes FEFO, flota, compras, tesorería y API REST en Swagger. | Laravel 13 · React · TypeScript · MySQL · Docker | [Ver demo](https://vortexerp.cfdevelopment.cl) |
+| 📊 [**Vortex Insight**](https://github.com/Faundezz21/Vortes_Insight) | Pipeline ETL sobre ~12,8M de órdenes públicas (ChileCompra 2019–2025, ~60 GB), deflactado con IPC y análisis HHI. | Python · Pandas · Parquet · Power BI · DAX | [Ver tablero](https://cfdevelopment.cl/vortex-insight.html) |
+| 🖥️ [**Vortex Core**](https://github.com/Faundezz21/Vortex_Core) | Centro de telemetría y control térmico para laptops Windows con API local protegida contra CSRF, instalador y CI. | Python · PowerShell · JavaScript · Inno Setup | — |
+| 🔥 [**CoreBlaze**](https://github.com/Faundezz21/CoreBlaze) | Stress test, benchmark y monitor térmico CPU/GPU para Windows: AVX2 + FMA, compute shader DirectX 11 y protección térmica. | C# · .NET 8 · WebView2 · DirectX 11 | — |
+| 🥗 [**RabEat**](https://github.com/Faundezz21/Rabeat) | App Android nativa de nutrición, ayuno intermitente y entrenamiento con análisis multimodal via Gemini AI, escáner QR/barras y Firebase. | Kotlin · Gemini AI · CameraX · Firebase | — |
+| 📱 [**V-Screen**](https://github.com/Faundezz21/V-Screen) | Visualización y control de teléfonos Android desde Windows a 120 Hz, con audio, grabación y transferencia de archivos. | Python · scrcpy · VBScript | — |
+| 🔧 [**DroidCore ADB**](https://github.com/Faundezz21/Droid_Core) | Utilidad de escritorio para Windows (sin root) para optimizar teléfonos Android por USB vía ADB. | PHP · ADB · Windows | — |
 
 ---
 
 ### 🛠️ Stack Tecnológico
 
-**Lenguajes & Backend**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
 **Frontend, Web & Móvil**
 
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+**Lenguajes & Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 **Bases de Datos (SQL / NoSQL)**
 
@@ -96,11 +99,13 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-**Cloud & Infraestructura**
+**Cloud, Despliegue & CI/CD**
 
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white)
 
@@ -113,30 +118,28 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ---
 
 ### 💼 Experiencia Profesional
 
-#### 🏥 Sistema Integrado de Inventario y Layout — *Dirección de Administración de Salud (DAS)*
-**Rol:** Desarrollador Full Stack · Líder Técnico · Arquitecto de Software
-- Definí el stack tecnológico y la arquitectura de la solución.
-- Diseñé el modelo de base de datos relacional para el control de **lotes, mermas y distribución física** en droguería.
-- Construí y consumí **APIs REST** documentadas con Swagger.
-- Lideré el proyecto desde el levantamiento de requerimientos hasta su **despliegue en producción**.
+#### 🏥 Sistema Integrado de Inventario y Layout (MediVortex) — *Dirección de Administración de Salud (DAS)*
+**Rol:** Desarrollador Full Stack · Tech Lead · Arquitecto de Software
+- Definí la arquitectura, el stack (`Laravel, PHP 8.4, MySQL, Tailwind CSS, Alpine.js, Three.js`) y lideré el despliegue en producción ([medivortex.cfdevelopment.cl](https://medivortex.cfdevelopment.cl)).
+- Modelé la base de datos relacional para recepción, inventario por lote, despacho **FEFO**, cuarentena, mermas, actas PDF con firma digital, etiquetas QR y mapa interactivo 2D/3D de bodega.
+- Coordinación directa con contrapartes del área de salud para levantar requerimientos y validar entregas con **Git**.
 
-#### 🏢 Desarrollo de Software & Soporte TI — *Empresa Viaterra*
-**Rol:** Desarrollador de Software · Soporte TI
-- Diseño, programación y mantenimiento de **aplicaciones web y servicios backend** para el control de procesos operativos.
-- Administración y optimización de bases de datos.
-- Soporte técnico **N1/N2** en hardware, servidores y redes.
+#### 🏢 Desarrollo Full Stack & Soporte TI — *Empresa Viaterra*
+**Rol:** Desarrollador Full Stack · Soporte de Infraestructura TI
+- Diseñé y desarrollé el ERP logístico integral **VortexERP** (`Laravel 13, React, TypeScript, MySQL, Docker`) y mantuve servicios en **C# / .NET**, **Angular** y **APIs REST (Swagger)**.
+- Administración y optimización de bases de datos **MySQL, PostgreSQL y SQL Server**.
+- Soporte técnico **N1/N2** en hardware, servidores, redes y continuidad operativa.
 
 #### 🎓 Plataformas de Educación Digital — *Dirección de Innovación UCSC*
 **Rol:** Desarrollador Web
-- Programación, **optimización de rendimiento** y mantenimiento evolutivo de plataformas e-learning como [*emprendeucsc.cl*](https://emprendeucsc.cl).
-- Resolución de incidencias y mejora continua de la experiencia de usuario.
+- Desarrollo, optimización de rendimiento y mantenimiento evolutivo de cursos asincrónicos en [*emprendeucsc.cl*](https://cfdevelopment.cl/emprende-ucsc.html) (`WordPress, PHP, HTML5, CSS3, JavaScript, Bootstrap`).
+- Depuración técnica, mejoras de interfaz y control de versiones colaborativo con **Git**.
 
 ---
 
@@ -144,9 +147,9 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 
 | Programa | Institución | Estado |
 |---|---|---|
-| 🎯 Ingeniería de Ejecución en Informática | Universidad Católica de la Santísima Concepción (UCSC) | **Egresado** |
+| 🎯 Ingeniería de Ejecución en Informática | Universidad Católica de la Santísima Concepción (UCSC) | **Egresado** (2023 – 2026) |
 | 💻 Técnico Universitario Analista de Sistemas y Programador de Dispositivos Informáticos | UCSC | **Titulado** |
-| 📡 Técnico de Nivel Medio en Telecomunicaciones | Colegio Tecnológico Darío Salas | **Titulado** (2018 – 2020 · Nota 6,7) |
+| 📡 Técnico de Nivel Medio en Telecomunicaciones | Colegio Tecnológico Darío Salas | **Titulado** (2016 – 2020 · Nota 6,7) |
 
 ### 📜 Certificaciones
 
@@ -160,7 +163,7 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
 | 🛒 Google Digital Marketing & E-commerce Professional Certificate | Google / Coursera | Marketing digital, analítica web, comercio electrónico |
 | 🧭 Google Data-Driven Decision Making (programa especializado) | Google / Coursera | Toma de decisiones basada en datos |
 | 👥 Google People Management Essentials (programa especializado) | Google / Coursera | Liderazgo y gestión de equipos |
-| 🤖 Google AI Essentials | Google / Coursera | IA aplicada a productividad y desarrollo |
+| 🤖 Google AI Essentials V1 | Google / Coursera | IA aplicada a productividad y desarrollo |
 
 ---
 
@@ -190,12 +193,12 @@ He trabajado en soluciones para el **sector salud**, la **gestión operativa emp
   <a href="https://cfdevelopment.cl/"><img src="https://img.shields.io/badge/Portafolio-cfdevelopment.cl-E5243B?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:cristobalfaundez21@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/Faundezz21"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/cristobal-fa%C3%BAndez-704b76323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/crist%C3%B3bal-fa%C3%BAndez-stuardo-704b76323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 - 💼 **Portafolio:** [cfdevelopment.cl](https://cfdevelopment.cl/)
 - 📧 **Email:** [cristobalfaundez21@gmail.com](mailto:cristobalfaundez21@gmail.com)
-- 💼 **LinkedIn:** [cristobal-faúndez](https://www.linkedin.com/in/cristobal-fa%C3%BAndez-704b76323/)
+- 💼 **LinkedIn:** [cristóbal-faúndez-stuardo](https://www.linkedin.com/in/crist%C3%B3bal-fa%C3%BAndez-stuardo-704b76323/)
 - 📍 **Ubicación:** Concepción / Cabrero, Región del Biobío, Chile
 - 🕐 **Disponibilidad:** Inmediata · 100% Remoto, Híbrido o Presencial
 
